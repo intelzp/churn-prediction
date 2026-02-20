@@ -1,0 +1,63 @@
+/* styles.css */
+
+QMainWindow {
+    background-color: #aca5f0;  /* Light background for the main window */
+
+}
+
+QLabel {
+    font-size: 14px;  /* Font size for labels */
+    margin: 2px;      /* Space around labels */
+    font-weight: bold;
+    color: #692759;
+
+
+}
+
+setWindowTitle {
+    font-size: 14px;  /* Font size for labels */
+    margin: 2px;      /* Space around labels */
+    font-weight: bold;
+    color: #5a5659;
+
+}
+QLineEdit {
+    padding: 8px;     /* Padding inside line edits */
+    font-size: 12px;  /* Font size for input fields */
+    border: 1px solid #e6bf8d;  /* Border for input fields */
+    border-radius: 10px;  /* Rounded corners */
+    right: 25%;
+
+}
+
+QPushButton {
+    background-color: #007BFF; /* Blue background */
+    color: white;               /* White text color */
+    border: none;               /* No border */
+    padding: 10px 15px;        /* Padding inside buttons */
+    border-radius: 5px;        /* Rounded corners */
+    font-size: 14px;           /* Font size for buttons */
+    cursor: pointer;           /* Pointer cursor on hover */
+    width: 20px;
+    right: 5%;
+
+
+
+}
+
+QPushButton:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+    transform: scale(5.05); /* Button grows on hover */
+    padding-left: 1px; /* Adds a slight shift effect */
+    box-shadow: 0 8px 12px rgba(152, 228, 130, 0.4); /* Increased shadow for hover */
+    transition: all 6s ease-out; /* Faster transition on hover */
+
+    
+}
+
+QComboBox {
+    padding: 8px;               /* Padding inside combo boxes */
+    border: 1px solid #ccc;     /* Border for combo boxes */
+    border-radius: 5px;         /* Rounded corners */
+    font-size: 14px;            /* Font size for combo boxes */
+}
